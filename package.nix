@@ -45,6 +45,7 @@ let
       libxkbcommon
       wayland
       xcb-util-cursor # required by Qt >= 6.5 xcb plugin
+      pcre2 # libpcre2-16, linked by IDA 9.5's bundled libQt6Core
     ])
     ++ (with pkgs; [
       libx11
@@ -54,6 +55,7 @@ let
       libxi
       libxcursor
       libxrandr
+      libxtst # linked directly by the ida GUI binary
       libxfixes
       libxau
       libxdmcp
